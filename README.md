@@ -4,7 +4,7 @@
 
 mirrors your iphone screen to a tesla's in-car browser, with the phone and the car each on their own connection, so you don't need a hotspot. park, open a video on your phone, and watch it on the car's screen. the car needs its own internet (premium connectivity or wifi) and audio goes over bluetooth, the same way music does.
 
-> the app and the relay are in a private repo. tesycast is a live product with a domain and a beta, so i don't publish the source, but if you're looking at my work i'll add you to the repo the same day. zacharyinyan [at] gmail [dot] com. the hard parts are written up on [zachinyang.com/work](https://zachinyang.com/work).
+> the app and the relay are in a private repo. tesycast is a live product with a domain and a beta, so i don't publish the source, but if you're looking at my work i'll add you to the repo the same day. zacharyinyan [at] gmail [dot] com. the hard parts are written up on [zachinyang.com/work](https://zachinyang.com/work). the commit log is in [history.md](history.md).
 
 ## why it sends pictures
 
